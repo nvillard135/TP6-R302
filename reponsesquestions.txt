@@ -1,0 +1,13 @@
+2.2.3)
+
+L'unité de mesure retournée est la nanoseconde. On divise la valeur obtenue par 1000000 pour avoir des ms.
+
+
+
+2.3.1.1)
+
+Dans le pire cas, la complexité est en O(n^2). 
+
+2.3.2.1)
+
+Une heuristique est une règle ou méthode rapide permettant d'avoir une solution optimale sans garantir d'obtenir le résultat optimal dans tous les cas.
